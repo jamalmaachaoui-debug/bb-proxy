@@ -1,17 +1,1 @@
-**1.** Oben bei "Name your file..." eintippen:
-```
-package.json
-```
-
-**2.** Dann in den großen weißen Bereich klicken und diesen Text einfügen:
-
-```json
-{
-  "name": "bb-proxy",
-  "version": "1.0.0",
-  "main": "server.js",
-  "scripts": { "start": "node server.js" }
-}
-```
-
-**3.** Oben rechts **"Commit changes"** klicken → nochmal **"Commit changes"**
+{"name":"bb-proxy","version":"1.0.0","main":"server.js","scripts":{"start":"node server.js"}}
